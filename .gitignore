@@ -1,0 +1,6 @@
+build/
+bin/
+*.class
+target/
+src/main/resources/config.properties
+config.properties
